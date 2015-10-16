@@ -13,3 +13,9 @@ Make sure to set the environment variables that you set during the initial setup
 * GITHUB_API_TOKEN
 
 Set `REDIS_URL` to the value of `REDISCLOUD_URL`. There is an underlying gem that does not support using `REDIS_PROVIDER`.
+
+# Buildpacks
+1. https://github.com/heroku/heroku-buildpack-ruby
+2. https://github.com/perobertson/heroku-buildpack-ssh
+
+The second buildpack will allow you to set a private ssh key of your choosing on the dynos, and set up the known hosts.
