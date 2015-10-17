@@ -29,3 +29,12 @@ heroku config:set SSH_KEY="$(cat /path/to/id_rsa)" > /dev/null
 heroku config:set SSH_KEY_PUB="$(cat /path/to/id_rsa.pub)"
 heroku config:set SSH_KNOWN_HOSTS="github.com"
 ```
+
+# Notes
+Managing a Heroku app while Shipit is deployed to Heroku is a little bit more complicated because you must use the platform-api since the toolbelt is not installed.
+
+
+Deploying to Heroku from Heroku is fairly straightforward by pushing the git repo. On
+
+
+If deploying to Heroku from Heroku, you will have to use the platform-api instead of relying on the toolbelt.
