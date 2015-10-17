@@ -22,3 +22,10 @@ Additionally you will need
 2. https://github.com/perobertson/heroku-buildpack-ssh
 
 The second buildpack will allow you to set a private ssh key of your choosing on the dynos, and set up the known hosts.
+
+Set the ssh keys and known hosts
+```
+heroku config:set SSH_KEY="$(cat /path/to/id_rsa)" > /dev/null
+heroku config:set SSH_KEY_PUB="$(cat /path/to/id_rsa.pub)"
+heroku config:set SSH_KNOWN_HOSTS="github.com"
+```
