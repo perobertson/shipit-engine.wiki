@@ -15,7 +15,7 @@ Make sure to set the environment variables that you set during the initial setup
 Additionally you will need
 * HEROKU_API_KEY if you are planning on deploying to Heroku
 * SHIPIT_HOST
-* REDIS_URL set to the value of `REDISCLOUD_URL`. There is an underlying gem that does not support using `REDIS_PROVIDER`.
+* REDIS_URL set to the value of `REDISCLOUD_URL`. There is an underlying gem that does not support using the variable `REDIS_PROVIDER`.
 
 # Buildpacks
 ```
